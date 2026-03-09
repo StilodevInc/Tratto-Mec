@@ -1,0 +1,96 @@
+:root { 
+    --primary: #4a90e2; 
+    --error: #e74c3c; 
+    --success: #2ecc71; 
+}
+
+body { 
+    font-family: 'Segoe UI', sans-serif; 
+    background: #f4f7f6; 
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    height: 100vh; 
+    margin: 0; 
+}
+
+.login-card { 
+    background: #fff; 
+    padding: 40px; 
+    border-radius: 12px; 
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1); 
+    width: 100%; 
+    max-width: 380px; 
+}
+
+h2 { 
+    text-align: center; 
+    color: #333; 
+    margin-bottom: 25px; 
+}
+
+.form-group { 
+    margin-bottom: 15px; 
+}
+
+label { 
+    display: block; 
+    margin-bottom: 5px; 
+    color: #666; 
+    font-size: 14px; 
+}
+
+input { 
+    width: 100%; 
+    padding: 12px; 
+    border: 1px solid #ddd; 
+    border-radius: 6px; 
+    box-sizing: border-box; 
+}
+
+button { 
+    width: 100%; 
+    padding: 12px; 
+    border: none; 
+    background: var(--primary); 
+    color: white; 
+    font-weight: bold; 
+    border-radius: 6px; 
+    cursor: pointer; 
+    margin-top: 10px; 
+}
+
+button:disabled { 
+    opacity: 0.5; 
+    cursor: not-allowed; 
+}
+
+#message { 
+    padding: 10px; 
+    border-radius: 4px; 
+    margin-bottom: 20px; 
+    text-align: center; 
+    font-size: 14px; 
+    display: none; 
+}
+
+.error { 
+    background: #fdeaea; 
+    color: var(--error); 
+    border: 1px solid var(--error); 
+}
+
+.success { 
+    background: #e9f7ef; 
+    color: var(--success); 
+    border: 1px solid var(--success); 
+}
+
+.register-link { 
+    display: block; 
+    text-align: center; 
+    margin-top: 15px; 
+    font-size: 14px; 
+    color: var(--primary); 
+    text-decoration: none; 
+}

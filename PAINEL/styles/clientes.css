@@ -1,0 +1,178 @@
+        .clients-header{
+            display:flex;
+            align-items:flex-start;
+            justify-content:space-between;
+            gap:14px;
+            margin-bottom:18px;
+        }
+        .clients-header h2{
+            margin:0;
+        }
+        .clients-header p{
+            margin:2px 0 0;
+            color:#9ca3af;
+            font-size:14px;
+        }
+        .clients-list{
+            margin-top:10px;
+        }
+        .client-card{
+            display:flex;
+            justify-content:space-between;
+            gap:18px;
+            padding:18px 20px;
+            border-radius:12px;
+            background:#020617;
+            border:1px solid #111827;
+            box-shadow:0 10px 30px rgba(15,23,42,0.55);
+            margin-bottom:12px;
+        }
+        .client-main{
+            display:flex;
+            flex-direction:column;
+            gap:6px;
+        }
+        .client-name{
+            font-size:16px;
+            font-weight:800;
+            color:#f9fafb;
+        }
+        .client-meta{
+            display:flex;
+            flex-wrap:wrap;
+            gap:10px 18px;
+            font-size:13px;
+            color:#9ca3af;
+        }
+        .client-meta span{
+            display:flex;
+            align-items:center;
+            gap:6px;
+        }
+        .client-meta i{
+            font-size:14px;
+            color:#16a34a;
+        }
+        .client-address{
+            font-size:13px;
+            color:#e5e7eb;
+            margin-top:4px;
+        }
+        .client-actions{
+            display:flex;
+            align-items:center;
+            gap:10px;
+            flex-shrink:0;
+        }
+        .badge-id{
+            font-size:11px;
+            text-transform:uppercase;
+            letter-spacing:.08em;
+            color:#6b7280;
+        }
+        .btn-edit-client{
+            display:inline-flex;
+            align-items:center;
+            gap:6px;
+            padding:8px 14px;
+            border-radius:999px;
+            border:1px solid #22c55e;
+            background:#16a34a;
+            color:#ecfdf5;
+            font-size:13px;
+            font-weight:700;
+            text-decoration:none;
+            cursor:pointer;
+            white-space:nowrap;
+        }
+        .btn-edit-client i{
+            font-size:16px;
+        }
+        .btn-edit-client:hover{
+            background:#22c55e;
+        }
+        .clients-empty{
+            padding:26px;
+            border-radius:12px;
+            background:#020617;
+            border:1px dashed #374151;
+            text-align:center;
+            color:#9ca3af;
+        }
+        .clients-error{
+            padding:16px 18px;
+            border-radius:10px;
+            background:#7f1d1d;
+            color:#fee2e2;
+            font-size:13px;
+            margin-bottom:16px;
+        }
+        .clients-search{
+            margin-bottom:18px;
+        }
+        .clients-search form{
+            display:flex;
+            gap:10px;
+            align-items:center;
+            flex-wrap:wrap;
+        }
+        .clients-search input[type="text"]{
+            flex:1;
+            min-width:220px;
+            padding:10px 14px;
+            border-radius:10px;
+            border:1px solid rgba(16,185,129,0.45);
+            background:rgba(16,185,129,0.06);
+            color:#000000;
+            font-size:14px;
+        }
+        .clients-search input[type="text"]::placeholder{
+            color:#6b7280;
+        }
+        .clients-search input[type="text"]:focus{
+            outline:none;
+            border-color:#22c55e;
+            box-shadow:0 0 0 2px rgba(34,197,94,0.2);
+        }
+        .clients-search button[type="submit"]{
+            display:inline-flex;
+            align-items:center;
+            gap:6px;
+            padding:10px 16px;
+            border-radius:10px;
+            border:1px solid #22c55e;
+            background:#16a34a;
+            color:#ecfdf5;
+            font-size:13px;
+            font-weight:700;
+            cursor:pointer;
+        }
+        .clients-search button[type="submit"]:hover{
+            background:#22c55e;
+        }
+        .clients-search a.btn-clear-search{
+            display:inline-flex;
+            align-items:center;
+            gap:6px;
+            padding:10px 14px;
+            border-radius:10px;
+            border:1px solid #4b5563;
+            background:transparent;
+            color:#9ca3af;
+            font-size:13px;
+            text-decoration:none;
+        }
+        .clients-search a.btn-clear-search:hover{
+            background:#374151;
+            color:#e5e7eb;
+        }
+        @media (max-width:768px){
+            .client-card{
+                flex-direction:column;
+                align-items:flex-start;
+            }
+            .client-actions{
+                width:100%;
+                justify-content:space-between;
+            }
+        }

@@ -1,0 +1,644 @@
+/* Service History Table Styles */
+
+
+
+.history-container {
+
+    background-color: var(--white);
+
+    border-radius: 8px;
+
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+
+    overflow: hidden;
+
+}
+
+
+
+.empty-state {
+
+    padding: 40px 20px;
+
+    text-align: center;
+
+    color: var(--grey-text);
+
+}
+
+
+
+.empty-state i {
+
+    font-size: 48px;
+
+    color: #d1d5db;
+
+    display: block;
+
+    margin-bottom: 12px;
+
+}
+
+
+
+.empty-state p {
+
+    font-size: 14px;
+
+    margin: 0;
+
+}
+
+
+
+/* Table Wrapper */
+
+.table-wrapper {
+
+    overflow-x: auto;
+
+    width: 100%;
+
+}
+
+
+
+.history-table {
+
+    width: 100%;
+
+    border-collapse: collapse;
+
+    font-size: 13px;
+
+}
+
+
+
+/* Table Header */
+
+.history-table thead {
+
+    background-color: #f3f4f6;
+
+    border-bottom: 2px solid #e5e7eb;
+
+}
+
+
+
+.history-table thead th {
+
+    padding: 14px 16px;
+
+    text-align: left;
+
+    font-weight: 600;
+
+    color: var(--dark-text);
+
+    font-size: 12px;
+
+    text-transform: uppercase;
+
+    letter-spacing: 0.5px;
+
+}
+
+
+
+/* Table Body */
+
+.history-table tbody tr {
+
+    border-bottom: 1px solid #e5e7eb;
+
+    transition: background-color 0.2s ease;
+
+}
+
+
+
+.history-table tbody tr:hover {
+
+    background-color: #fafafa;
+
+}
+
+
+
+.history-table tbody tr:last-child {
+
+    border-bottom: none;
+
+}
+
+
+
+.history-table tbody td {
+
+    padding: 14px 16px;
+
+    color: var(--dark-text);
+
+    vertical-align: middle;
+
+}
+
+
+
+/* Placa Cell */
+
+.placa-cell {
+
+    width: 100px;
+
+}
+
+
+
+.placa-badge {
+
+    display: inline-block;
+
+    background-color: #f0f0f0;
+
+    color: #333;
+
+    padding: 4px 10px;
+
+    border-radius: 4px;
+
+    font-weight: 600;
+
+    font-size: 12px;
+
+    letter-spacing: 1px;
+
+}
+
+
+
+/* Cliente Cell */
+
+.cliente-cell {
+
+    width: 180px;
+
+}
+
+
+
+.cliente-info {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 2px;
+
+}
+
+
+
+.cliente-name {
+
+    font-weight: 600;
+
+    color: var(--dark-text);
+
+    font-size: 13px;
+
+}
+
+
+
+.veiculo-info {
+
+    font-size: 11px;
+
+    color: #64748b;
+
+}
+
+
+
+/* Serviço Cell */
+
+.servico-cell {
+
+    width: 200px;
+
+    max-width: 200px;
+
+}
+
+
+
+.servico-text {
+
+    display: -webkit-box;
+
+    display: box;
+
+    -webkit-line-clamp: 1;
+
+    line-clamp: 1;
+
+    -webkit-box-orient: vertical;
+
+    overflow: hidden;
+
+    text-overflow: ellipsis;
+
+    word-break: break-word;
+
+    color: #4b5563;
+
+    font-size: 13px;
+
+}
+
+
+
+/* Status Cell */
+
+.status-cell {
+
+    width: 140px;
+
+}
+
+
+
+.status-badge {
+
+    display: inline-block;
+
+    padding: 6px 10px;
+
+    border-radius: 4px;
+
+    font-weight: 700;
+
+    font-size: 11px;
+
+    text-transform: uppercase;
+
+    letter-spacing: 0.5px;
+
+    text-align: center;
+
+    min-width: 110px;
+
+}
+
+
+
+/* Status Colors - Following the existing design */
+
+.status-badge.concluido {
+
+    background-color: #dcfce7;
+
+    color: #166534;
+
+}
+
+
+
+.status-badge.em-andamento {
+
+    background-color: #fee2e2;
+
+    color: #991b1b;
+
+}
+
+
+
+.status-badge.em-execucao {
+
+    background-color: #dcfce7;
+
+    color: #166534;
+
+}
+
+
+
+.status-badge.aguardando {
+
+    background-color: #fef9c3;
+
+    color: #854d0e;
+
+}
+
+
+
+.status-badge.cancelado {
+
+    background-color: #f3e8ff;
+
+    color: #6b21a8;
+
+}
+
+
+
+.status-badge.aberto {
+
+    background-color: #ede9fe;
+
+    color: #5b21b6;
+
+}
+
+
+
+/* Mecânico Cell */
+
+.mecanico-cell {
+
+    width: 140px;
+
+}
+
+
+
+.mecanico-name {
+
+    color: #4b5563;
+
+    font-size: 13px;
+
+    font-weight: 500;
+
+}
+
+
+
+/* Data Cell */
+
+.data-cell {
+
+    width: 100px;
+
+    text-align: center;
+
+}
+
+
+
+.data-text {
+
+    color: #6b7280;
+
+    font-size: 13px;
+
+}
+
+
+
+/* Total Cell */
+
+.total-cell {
+
+    width: 110px;
+
+    text-align: right;
+
+    font-weight: 600;
+
+}
+
+
+
+.total-text {
+
+    color: var(--dark-text);
+
+    font-weight: 700;
+
+}
+
+
+
+/* Ações Cell */
+
+.acoes-cell {
+
+    width: 100px;
+
+    text-align: center;
+
+}
+
+
+
+.acoes-group {
+
+    display: flex;
+
+    gap: 6px;
+
+    justify-content: center;
+
+    align-items: center;
+
+}
+
+
+
+.btn-action {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    width: 28px;
+
+    height: 28px;
+
+    border-radius: 4px;
+
+    border: none;
+
+    background-color: transparent;
+
+    color: #64748b;
+
+    cursor: pointer;
+
+    transition: all 0.2s ease;
+
+    font-size: 16px;
+
+    text-decoration: none;
+
+}
+
+
+
+.btn-action:hover {
+
+    background-color: #f1f5f9;
+
+}
+
+
+
+.btn-print:hover {
+
+    color: #2563eb;
+
+}
+
+
+
+.btn-edit:hover {
+
+    color: #059669;
+
+}
+
+
+
+.btn-delete:hover {
+
+    color: #dc2626;
+
+    background-color: #fef2f2;
+
+}
+
+
+
+/* Responsive Design */
+
+@media (max-width: 1400px) {
+
+    .history-table {
+
+        font-size: 12px;
+
+    }
+
+
+
+    .history-table thead th,
+
+    .history-table tbody td {
+
+        padding: 12px 10px;
+
+    }
+
+
+
+    .servico-cell {
+
+        width: 150px;
+
+    }
+
+
+
+    .cliente-cell {
+
+        width: 140px;
+
+    }
+
+}
+
+
+
+@media (max-width: 1200px) {
+
+    .table-wrapper {
+
+        overflow-x: auto;
+
+    }
+
+
+
+    .history-table {
+
+        font-size: 11px;
+
+        min-width: 900px;
+
+    }
+
+
+
+    .servico-text {
+
+        -webkit-line-clamp: 1;
+
+    }
+
+}
+
+
+
+@media (max-width: 768px) {
+
+    .history-table {
+
+        font-size: 10px;
+
+        min-width: 100%;
+
+    }
+
+
+
+    .history-table thead th,
+
+    .history-table tbody td {
+
+        padding: 10px 8px;
+
+    }
+
+
+
+    .placa-badge {
+
+        font-size: 10px;
+
+        padding: 3px 6px;
+
+    }
+
+
+
+    .status-badge {
+
+        min-width: 80px;
+
+        font-size: 9px;
+
+    }
+
+
+
+    .btn-action {
+
+        width: 24px;
+
+        height: 24px;
+
+        font-size: 14px;
+
+    }
+
+}
+

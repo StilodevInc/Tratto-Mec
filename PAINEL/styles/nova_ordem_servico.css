@@ -1,0 +1,223 @@
+
+        .form-container {
+            background-color: #f1f5f9;
+            border-radius: 12px;
+            padding: 40px;
+            display: grid;
+            grid-template-columns: 1fr 1.5fr;
+            gap: 40px;
+            position: relative;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+        }
+        .close-btn {
+            position: absolute;
+            top: 25px;
+            right: 25px;
+            font-size: 24px;
+            color: #94a3b8;
+            text-decoration: none;
+            font-weight: 700;
+        }
+        .close-btn:hover { color: var(--red); }
+
+        .form-section-title {
+            font-size: 20px;
+            font-weight: 700;
+            color: var(--dark-text);
+            margin-bottom: 30px;
+            text-transform: uppercase;
+        }
+
+        .form-group { margin-bottom: 25px; }
+        .form-group label { display: block; font-size: 13px; font-weight: 600; margin-bottom: 10px; color: var(--dark-text); }
+        .form-group label span { color: var(--red); }
+        
+        .form-group select, .form-group textarea, .form-group input {
+            width: 100%;
+            padding: 14px;
+            border: 1px solid #cbd5e1;
+            border-radius: 8px;
+            background-color: white;
+            font-size: 14px;
+            color: var(--dark-text);
+            outline: none;
+        }
+        .form-group select:focus, .form-group textarea:focus, .form-group input:focus {
+            border-color: var(--green);
+        }
+
+        .right-section {
+            background-color: #e2e8f0;
+            padding: 30px;
+            border-radius: 12px;
+        }
+
+        .pecas-box {
+            background: #fff;
+            border-radius: 12px;
+            border: 1px solid #cbd5e1;
+            overflow: hidden;
+            margin-bottom: 30px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+        }
+        .pecas-title {
+            font-size: 16px;
+            font-weight: 800;
+            color: var(--dark-text);
+            margin: 0;
+            padding: 14px 18px;
+            background: rgba(16,185,129,0.08);
+            border-bottom: 1px solid rgba(16,185,129,0.15);
+        }
+        .pecas-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 14px;
+        }
+        .pecas-table th {
+            text-align: left;
+            padding: 12px 18px;
+            font-weight: 700;
+            color: #64748b;
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            border-bottom: 1px solid #e2e8f0;
+        }
+        .pecas-table td {
+            padding: 12px 18px;
+            border-bottom: 1px solid #f1f5f9;
+            vertical-align: middle;
+        }
+        .pecas-add-row td {
+            background: #f8fafc;
+            border-bottom: 1px solid #e2e8f0;
+        }
+        .pecas-table select {
+            width: 100%;
+            min-width: 180px;
+            padding: 10px 12px;
+            border: 1px solid #cbd5e1;
+            border-radius: 8px;
+            font-size: 14px;
+            background: #fff;
+        }
+        .pecas-table select:focus { outline: none; border-color: var(--green); }
+        .peca-preco-display {
+            font-weight: 700;
+            color: var(--dark-text);
+        }
+        .pecas-table input[type="number"].peca-qtd-input,
+        .pecas-table #pecaQtdInput {
+            width: 80px;
+            padding: 10px;
+            border: 1px solid #cbd5e1;
+            border-radius: 8px;
+            font-size: 14px;
+            text-align: center;
+        }
+        .btn-add-peca {
+            background: var(--green);
+            border: none;
+            padding: 10px 16px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: 700;
+            font-size: 13px;
+            display: inline-flex;
+            align-items: center;
+            color: #fff;
+            transition: 0.2s;
+        }
+        .btn-add-peca i { margin-right: 6px; font-size: 16px; }
+        .btn-add-peca:hover { background: #059669; }
+        .no-peca-row .no-peca {
+            text-align: center;
+            color: #94a3b8;
+            font-size: 13px;
+            font-weight: 500;
+            padding: 20px 0;
+        }
+        .peca-item .peca-nome { font-weight: 600; color: var(--dark-text); }
+        .peca-item .peca-preco { font-weight: 600; color: #64748b; }
+        .peca-item .peca-qtd-input {
+            width: 80px;
+            padding: 8px;
+            border: 1px solid #e2e8f0;
+            border-radius: 6px;
+            text-align: center;
+        }
+        .peca-item .peca-qtd-input:focus { outline: none; border-color: var(--green); }
+        .remove-peca {
+            color: #94a3b8;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 32px;
+            height: 32px;
+            border-radius: 6px;
+            transition: 0.15s;
+        }
+        .remove-peca:hover { color: var(--red); background: rgba(239,68,68,0.1); }
+
+        .form-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 20px;
+        }
+
+        .mao-obra-container {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        .mao-obra-container label { font-size: 14px; font-weight: 700; color: var(--dark-text); }
+        .mao-obra-container input { width: 120px; text-align: center; }
+
+        .btn-group { display: flex; flex-direction: column; gap: 12px; }
+        .btn-save { 
+            background-color: var(--green); 
+            color: white; 
+            border: none; 
+            padding: 14px 40px; 
+            border-radius: 8px; 
+            cursor: pointer; 
+            font-weight: 700; 
+            font-size: 15px;
+            transition: 0.2s;
+        }
+        .btn-save:hover { opacity: 0.9; }
+        .btn-cancel { 
+            background-color: #cbd5e1; 
+            color: var(--dark-text); 
+            text-decoration: none; 
+            padding: 14px 40px; 
+            border-radius: 8px; 
+            text-align: center; 
+            font-weight: 700; 
+            font-size: 15px;
+            transition: 0.2s;
+        }
+        .btn-cancel:hover { background-color: #94a3b8; }
+
+        .total-box {
+            margin-top: 30px;
+            background-color: #cbd5e1;
+            padding: 20px 25px;
+            border-radius: 10px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .total-box span { font-size: 16px; font-weight: 700; color: var(--dark-text); }
+        .total-box .total-value { color: var(--green); font-size: 24px; font-weight: 800; }
+
+        .form-group select[multiple] { min-height: 120px; }
+
+    .sidebar img {
+    width: 50px;
+    height: auto;
+}       
+        

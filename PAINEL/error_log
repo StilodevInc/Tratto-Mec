@@ -1,0 +1,270 @@
+[05-Mar-2026 05:20:52 UTC] db.php: tentando conexão em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 05:20:52 UTC] db.php: conectado com sucesso em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 05:20:52 UTC] painel_adm history query returned 2 rows
+[05-Mar-2026 05:20:52 UTC] db.php: tentando conexão em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 05:20:52 UTC] db.php: conectado com sucesso em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 05:20:59 UTC] db.php: tentando conexão em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 05:20:59 UTC] db.php: conectado com sucesso em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 05:20:59 UTC] ordens_servico query returned 2 rows
+[05-Mar-2026 05:21:00 UTC] db.php: tentando conexão em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 05:21:00 UTC] db.php: conectado com sucesso em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 05:21:03 UTC] nova_ordem: start
+[05-Mar-2026 05:21:03 UTC] db.php: tentando conexão em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 05:21:03 UTC] db.php: conectado com sucesso em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 05:21:03 UTC] nova_ordem_servico: connected to database stilodev_mec on host blackbird.kangaroo.srv.br via TCP/IP
+[05-Mar-2026 05:21:03 UTC] nova_ordem_servico: status column type=varchar(100)
+[05-Mar-2026 05:21:03 UTC] nova_ordem_servico: status column altered to VARCHAR(100)
+[05-Mar-2026 05:21:04 UTC] db.php: tentando conexão em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 05:21:04 UTC] db.php: conectado com sucesso em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 05:21:10 UTC] db.php: tentando conexão em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 05:21:10 UTC] db.php: conectado com sucesso em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 05:21:10 UTC] ordens_servico query returned 2 rows
+[05-Mar-2026 05:21:11 UTC] db.php: tentando conexão em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 05:21:11 UTC] db.php: conectado com sucesso em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 05:22:03 UTC] db.php: tentando conexão em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 05:22:03 UTC] db.php: conectado com sucesso em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 05:22:03 UTC] painel_adm history query returned 2 rows
+[05-Mar-2026 05:22:03 UTC] db.php: tentando conexão em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 05:22:03 UTC] db.php: conectado com sucesso em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 05:22:07 UTC] db.php: tentando conexão em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 05:22:07 UTC] db.php: conectado com sucesso em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 05:22:07 UTC] ordens_servico query returned 2 rows
+[05-Mar-2026 05:22:08 UTC] db.php: tentando conexão em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 05:22:08 UTC] db.php: conectado com sucesso em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 05:22:12 UTC] nova_ordem: start
+[05-Mar-2026 05:22:12 UTC] db.php: tentando conexão em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 05:22:12 UTC] db.php: conectado com sucesso em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 05:22:12 UTC] nova_ordem_servico: connected to database stilodev_mec on host blackbird.kangaroo.srv.br via TCP/IP
+[05-Mar-2026 05:22:12 UTC] nova_ordem_servico: status column type=varchar(100)
+[05-Mar-2026 05:22:12 UTC] nova_ordem_servico: status column altered to VARCHAR(100)
+[05-Mar-2026 05:22:13 UTC] db.php: tentando conexão em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 05:22:13 UTC] db.php: conectado com sucesso em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 05:57:15 UTC] nova_ordem: start
+[05-Mar-2026 05:57:15 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 05:57:15 UTC] nova_ordem_servico: connected to database stilodev_mec on host blackbird.kangaroo.srv.br via TCP/IP
+[05-Mar-2026 05:57:15 UTC] nova_ordem_servico: status column type=varchar(100)
+[05-Mar-2026 05:57:15 UTC] nova_ordem_servico: status column altered to VARCHAR(100)
+[05-Mar-2026 05:57:16 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 05:57:18 UTC] nova_ordem: start
+[05-Mar-2026 05:57:18 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 05:57:18 UTC] nova_ordem_servico: connected to database stilodev_mec on host blackbird.kangaroo.srv.br via TCP/IP
+[05-Mar-2026 05:57:18 UTC] nova_ordem_servico: status column type=varchar(100)
+[05-Mar-2026 05:57:18 UTC] nova_ordem_servico: status column altered to VARCHAR(100)
+[05-Mar-2026 05:57:18 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 05:57:47 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 05:57:47 UTC] painel_adm history query returned 2 rows
+[05-Mar-2026 05:57:47 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 05:57:50 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 05:57:50 UTC] ordens_servico query returned 2 rows
+[05-Mar-2026 05:57:50 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 05:57:52 UTC] nova_ordem: start
+[05-Mar-2026 05:57:52 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 05:57:52 UTC] nova_ordem_servico: connected to database stilodev_mec on host blackbird.kangaroo.srv.br via TCP/IP
+[05-Mar-2026 05:57:52 UTC] nova_ordem_servico: status column type=varchar(100)
+[05-Mar-2026 05:57:52 UTC] nova_ordem_servico: status column altered to VARCHAR(100)
+[05-Mar-2026 05:57:53 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 05:58:17 UTC] nova_ordem: start
+[05-Mar-2026 05:58:17 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 05:58:17 UTC] nova_ordem_servico: connected to database stilodev_mec on host blackbird.kangaroo.srv.br via TCP/IP
+[05-Mar-2026 05:58:17 UTC] nova_ordem_servico: status column type=varchar(100)
+[05-Mar-2026 05:58:17 UTC] nova_ordem_servico: status column altered to VARCHAR(100)
+[05-Mar-2026 05:58:17 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 05:58:18 UTC] nova_ordem: start
+[05-Mar-2026 05:58:18 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 05:58:18 UTC] nova_ordem_servico: connected to database stilodev_mec on host blackbird.kangaroo.srv.br via TCP/IP
+[05-Mar-2026 05:58:18 UTC] nova_ordem_servico: status column type=varchar(100)
+[05-Mar-2026 05:58:18 UTC] nova_ordem_servico: status column altered to VARCHAR(100)
+[05-Mar-2026 05:58:18 UTC] nova_ordem: start
+[05-Mar-2026 05:58:18 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 05:58:18 UTC] nova_ordem_servico: connected to database stilodev_mec on host blackbird.kangaroo.srv.br via TCP/IP
+[05-Mar-2026 05:58:18 UTC] nova_ordem_servico: status column type=varchar(100)
+[05-Mar-2026 05:58:18 UTC] nova_ordem_servico: status column altered to VARCHAR(100)
+[05-Mar-2026 05:58:18 UTC] nova_ordem: start
+[05-Mar-2026 05:58:18 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 05:58:18 UTC] nova_ordem_servico: connected to database stilodev_mec on host blackbird.kangaroo.srv.br via TCP/IP
+[05-Mar-2026 05:58:18 UTC] nova_ordem_servico: status column type=varchar(100)
+[05-Mar-2026 05:58:18 UTC] nova_ordem_servico: status column altered to VARCHAR(100)
+[05-Mar-2026 05:58:18 UTC] nova_ordem: start
+[05-Mar-2026 05:58:18 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 05:58:18 UTC] nova_ordem_servico: connected to database stilodev_mec on host blackbird.kangaroo.srv.br via TCP/IP
+[05-Mar-2026 05:58:18 UTC] nova_ordem_servico: status column type=varchar(100)
+[05-Mar-2026 05:58:18 UTC] nova_ordem_servico: status column altered to VARCHAR(100)
+[05-Mar-2026 05:58:18 UTC] nova_ordem: start
+[05-Mar-2026 05:58:18 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 05:58:18 UTC] nova_ordem_servico: connected to database stilodev_mec on host blackbird.kangaroo.srv.br via TCP/IP
+[05-Mar-2026 05:58:18 UTC] nova_ordem_servico: status column type=varchar(100)
+[05-Mar-2026 05:58:18 UTC] nova_ordem_servico: status column altered to VARCHAR(100)
+[05-Mar-2026 05:58:19 UTC] nova_ordem: start
+[05-Mar-2026 05:58:19 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 05:58:19 UTC] nova_ordem_servico: connected to database stilodev_mec on host blackbird.kangaroo.srv.br via TCP/IP
+[05-Mar-2026 05:58:19 UTC] nova_ordem_servico: status column type=varchar(100)
+[05-Mar-2026 05:58:19 UTC] nova_ordem_servico: status column altered to VARCHAR(100)
+[05-Mar-2026 05:58:19 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 05:58:26 UTC] nova_ordem: start
+[05-Mar-2026 05:58:26 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 05:58:26 UTC] nova_ordem_servico: connected to database stilodev_mec on host blackbird.kangaroo.srv.br via TCP/IP
+[05-Mar-2026 05:58:26 UTC] nova_ordem_servico: status column type=varchar(100)
+[05-Mar-2026 05:58:26 UTC] nova_ordem_servico: status column altered to VARCHAR(100)
+[05-Mar-2026 05:58:27 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 05:58:27 UTC] nova_ordem: start
+[05-Mar-2026 05:58:27 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 05:58:27 UTC] nova_ordem_servico: connected to database stilodev_mec on host blackbird.kangaroo.srv.br via TCP/IP
+[05-Mar-2026 05:58:27 UTC] nova_ordem_servico: status column type=varchar(100)
+[05-Mar-2026 05:58:27 UTC] nova_ordem_servico: status column altered to VARCHAR(100)
+[05-Mar-2026 05:58:27 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 05:59:20 UTC] nova_ordem: start
+[05-Mar-2026 05:59:20 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 05:59:20 UTC] nova_ordem_servico: connected to database stilodev_mec on host blackbird.kangaroo.srv.br via TCP/IP
+[05-Mar-2026 05:59:20 UTC] nova_ordem_servico: status column type=varchar(100)
+[05-Mar-2026 05:59:20 UTC] nova_ordem_servico: status column altered to VARCHAR(100)
+[05-Mar-2026 05:59:20 UTC] nova_ordem_servico: received status='Em execução' length=13
+[05-Mar-2026 05:59:20 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 05:59:20 UTC] painel_adm history query returned 3 rows
+[05-Mar-2026 05:59:20 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 05:59:26 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 05:59:27 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 05:59:28 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 05:59:28 UTC] ordens_servico query returned 3 rows
+[05-Mar-2026 05:59:28 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 05:59:29 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 05:59:30 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 05:59:39 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 05:59:39 UTC] ordens_servico query returned 3 rows
+[05-Mar-2026 05:59:39 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 05:59:46 UTC] nova_ordem: start
+[05-Mar-2026 05:59:46 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 05:59:46 UTC] nova_ordem_servico: connected to database stilodev_mec on host blackbird.kangaroo.srv.br via TCP/IP
+[05-Mar-2026 05:59:46 UTC] nova_ordem_servico: status column type=varchar(100)
+[05-Mar-2026 05:59:46 UTC] nova_ordem_servico: status column altered to VARCHAR(100)
+[05-Mar-2026 05:59:47 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 06:00:21 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 06:00:21 UTC] ordens_servico query returned 3 rows
+[05-Mar-2026 06:00:21 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 06:00:33 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 06:00:33 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 06:00:52 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 06:00:52 UTC] ordens_servico query returned 3 rows
+[05-Mar-2026 06:00:52 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 06:01:02 UTC] nova_ordem: start
+[05-Mar-2026 06:01:02 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 06:01:02 UTC] nova_ordem_servico: connected to database stilodev_mec on host blackbird.kangaroo.srv.br via TCP/IP
+[05-Mar-2026 06:01:02 UTC] nova_ordem_servico: status column type=varchar(100)
+[05-Mar-2026 06:01:02 UTC] nova_ordem_servico: status column altered to VARCHAR(100)
+[05-Mar-2026 06:01:03 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:11:38 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:11:38 UTC] painel_adm history query returned 3 rows
+[05-Mar-2026 13:11:39 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:11:43 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:11:43 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:11:46 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:11:46 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:11:47 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:11:48 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:11:48 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:11:48 UTC] ordens_servico query returned 3 rows
+[05-Mar-2026 13:11:49 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:11:50 UTC] nova_ordem: start
+[05-Mar-2026 13:11:50 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:11:50 UTC] nova_ordem_servico: connected to database stilodev_mec on host blackbird.kangaroo.srv.br via TCP/IP
+[05-Mar-2026 13:11:50 UTC] nova_ordem_servico: status column type=varchar(100)
+[05-Mar-2026 13:11:50 UTC] nova_ordem_servico: status column altered to VARCHAR(100)
+[05-Mar-2026 13:11:50 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:11:57 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:11:57 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:11:58 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:11:58 UTC] ordens_servico query returned 3 rows
+[05-Mar-2026 13:11:58 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:11:59 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:11:59 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:12:04 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:12:04 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:12:10 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:12:10 UTC] ordens_servico query returned 3 rows
+[05-Mar-2026 13:12:10 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:12:11 UTC] nova_ordem: start
+[05-Mar-2026 13:12:11 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:12:11 UTC] nova_ordem_servico: connected to database stilodev_mec on host blackbird.kangaroo.srv.br via TCP/IP
+[05-Mar-2026 13:12:11 UTC] nova_ordem_servico: status column type=varchar(100)
+[05-Mar-2026 13:12:11 UTC] nova_ordem_servico: status column altered to VARCHAR(100)
+[05-Mar-2026 13:12:12 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:12:18 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:12:18 UTC] ordens_servico query returned 3 rows
+[05-Mar-2026 13:12:18 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:12:23 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:12:23 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:12:32 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:12:32 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:12:33 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:12:34 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:12:35 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:12:35 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:12:45 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:12:45 UTC] ordens_servico query returned 3 rows
+[05-Mar-2026 13:12:45 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:12:47 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:12:47 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:12:48 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:12:49 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:12:49 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:12:49 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:12:58 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:12:58 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:13:02 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:13:02 UTC] ordens_servico query returned 3 rows
+[05-Mar-2026 13:13:03 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:13:09 UTC] nova_ordem: start
+[05-Mar-2026 13:13:09 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:13:09 UTC] nova_ordem_servico: connected to database stilodev_mec on host blackbird.kangaroo.srv.br via TCP/IP
+[05-Mar-2026 13:13:09 UTC] nova_ordem_servico: status column type=varchar(100)
+[05-Mar-2026 13:13:09 UTC] nova_ordem_servico: status column altered to VARCHAR(100)
+[05-Mar-2026 13:13:10 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:13:14 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:13:14 UTC] ordens_servico query returned 3 rows
+[05-Mar-2026 13:13:14 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:13:15 UTC] nova_ordem: start
+[05-Mar-2026 13:13:15 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:13:15 UTC] nova_ordem_servico: connected to database stilodev_mec on host blackbird.kangaroo.srv.br via TCP/IP
+[05-Mar-2026 13:13:15 UTC] nova_ordem_servico: status column type=varchar(100)
+[05-Mar-2026 13:13:15 UTC] nova_ordem_servico: status column altered to VARCHAR(100)
+[05-Mar-2026 13:13:16 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:13:20 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:13:20 UTC] ordens_servico query returned 3 rows
+[05-Mar-2026 13:13:20 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:13:21 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:13:22 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:16:00 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:16:00 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:16:01 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:16:01 UTC] ordens_servico query returned 3 rows
+[05-Mar-2026 13:16:01 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:16:02 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:16:02 UTC] painel_adm history query returned 3 rows
+[05-Mar-2026 13:16:02 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:16:03 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:16:03 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:16:25 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:16:25 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:16:30 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:16:31 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:16:33 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:16:33 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:16:34 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:16:35 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:16:36 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:16:36 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:16:52 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:16:52 UTC] painel_adm history query returned 3 rows
+[05-Mar-2026 13:16:53 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:17:35 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:17:35 UTC] painel_adm history query returned 0 rows
+[05-Mar-2026 13:17:35 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:17:37 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:17:37 UTC] painel_adm history query returned 3 rows
+[05-Mar-2026 13:17:37 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:17:52 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:17:52 UTC] ordens_servico query returned 3 rows
+[05-Mar-2026 13:17:52 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:17:55 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:18:04 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec
+[05-Mar-2026 13:18:04 UTC] painel_adm history query returned 3 rows
+[05-Mar-2026 13:18:04 UTC] db.php: conectado (remote) em blackbird.kangaroo.srv.br/stilodev_mec

@@ -1,0 +1,179 @@
+/* Profile dropdown menu */
+.profile-dropdown-wrap {
+    position: relative;
+}
+
+.profile-trigger {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    padding: 4px 0;
+    border-radius: 10px;
+    transition: background 0.15s;
+}
+
+.profile-trigger:hover {
+    background: rgba(255,255,255,0.08);
+}
+
+.profile-menu {
+    position: absolute;
+    left: 0;
+    top: calc(100% + 8px);
+    min-width: 220px;
+    background: var(--white);
+    border: 1px solid rgba(15,23,42,0.1);
+    border-radius: 12px;
+    box-shadow: 0 12px 32px rgba(15,23,42,0.18);
+    padding: 8px;
+    z-index: 1000;
+    display: none;
+}
+
+.profile-menu.open {
+    display: block;
+}
+
+.profile-menu-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    padding: 10px 14px;
+    border: none;
+    border-radius: 8px;
+    background: transparent;
+    color: var(--dark-text);
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    text-align: left;
+    transition: background 0.12s;
+}
+
+.profile-menu-item:hover {
+    background: rgba(16,185,129,0.1);
+}
+
+.profile-menu-item i {
+    font-size: 20px;
+    color: var(--green);
+}
+
+.profile-menu-version {
+    margin-top: 8px;
+    padding-top: 8px;
+    border-top: 1px solid rgba(15,23,42,0.08);
+    font-size: 11px;
+    color: var(--grey-text);
+    text-align: center;
+}
+
+/* Profile modal */
+.profile-modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(15,23,42,0.5);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+    padding: 24px;
+}
+
+.profile-modal-overlay.open {
+    display: flex;
+}
+
+.profile-modal {
+    background: var(--white);
+    border-radius: 16px;
+    width: 100%;
+    max-width: 420px;
+    box-shadow: 0 24px 48px rgba(15,23,42,0.2);
+    overflow: hidden;
+}
+
+.profile-modal-header {
+    padding: 20px 24px;
+    border-bottom: 1px solid rgba(15,23,42,0.08);
+}
+
+.profile-modal-header h3 {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--dark-text);
+    margin: 0;
+}
+
+.profile-modal-body {
+    padding: 24px;
+}
+
+.profile-field {
+    margin-bottom: 18px;
+}
+
+.profile-field label {
+    display: block;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--grey-text);
+    margin-bottom: 6px;
+}
+
+.profile-field input {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid rgba(15,23,42,0.12);
+    border-radius: 10px;
+    font-size: 14px;
+    background: var(--white);
+    color: var(--dark-text);
+    box-sizing: border-box;
+}
+
+.profile-field input:focus {
+    outline: none;
+    border-color: var(--green);
+    box-shadow: 0 0 0 3px rgba(16,185,129,0.15);
+}
+
+.profile-field input[readonly] {
+    background: #f8fafc;
+    color: var(--grey-text);
+}
+
+.profile-modal-footer {
+    padding: 16px 24px;
+    border-top: 1px solid rgba(15,23,42,0.08);
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.profile-modal-footer .btn {
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    border: none;
+}
+
+.profile-modal-footer .btn-close {
+    background: #f1f5f9;
+    color: var(--grey-text);
+}
+
+.profile-modal-footer .btn-save {
+    background: var(--green);
+    color: white;
+}
+
+.profile-modal-footer .btn-save:hover {
+    background: #059669;
+}
+
