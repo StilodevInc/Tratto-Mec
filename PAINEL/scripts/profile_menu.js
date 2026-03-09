@@ -21,6 +21,7 @@ function initProfileMenu() {
         perfilBtn.addEventListener('click', (e) => {
             e.stopPropagation();
             menu.classList.remove('open');
+            document.body.classList.remove('sidebar-open');
             openProfileModal();
         });
     }
@@ -32,6 +33,7 @@ function initProfileMenu() {
         sairBtn.addEventListener('click', async (e) => {
             e.stopPropagation();
             menu.classList.remove('open');
+            document.body.classList.remove('sidebar-open');
             try {
                 const { initializeApp, getApp } = await import("https://www.gstatic.com/firebasejs/10.9.0/firebase-app.js");
                 const { getAuth, signOut } = await import("https://www.gstatic.com/firebasejs/10.9.0/firebase-auth.js");

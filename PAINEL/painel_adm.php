@@ -777,6 +777,7 @@ if (!$conn->connect_error) {
 
     <?php include 'includes/profile_modal.php'; ?>
 
+    <script src="scripts/sidebar_mobile.js"></script>
     <script type="module" src="scripts/profile_menu.js"></script>
     <script type="module" src="scripts/nome_usuario.js"></script>
     <script>

@@ -1,3 +1,50 @@
+/* Botão hamburger - visível apenas no mobile */
+.mobile-menu-btn {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: none;
+  border-radius: 10px;
+  background: rgba(16, 185, 129, 0.15);
+  color: var(--green);
+  cursor: pointer;
+  font-size: 24px;
+  flex-shrink: 0;
+  transition: background 0.2s;
+}
+.mobile-menu-btn:hover {
+  background: rgba(16, 185, 129, 0.25);
+}
+.mobile-menu-btn i {
+  font-size: 26px;
+}
+
+.mobile-nav-bar {
+  display: none;
+  padding: 12px 0 16px;
+  margin-bottom: 0;
+}
+
+/* Overlay do sidebar (mobile) */
+.sidebar-overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.6);
+  z-index: 999;
+  opacity: 0;
+  transition: opacity 0.25s ease;
+  pointer-events: none;
+}
+body.sidebar-open .sidebar-overlay {
+  display: block;
+  opacity: 1;
+  pointer-events: auto;
+}
+
 @media (max-width: 1200px) {
   .dashboard-cards {
     grid-template-columns: repeat(2, 1fr);
@@ -12,10 +59,10 @@
 
 @media (max-width: 1024px) {
   .sidebar {
-    width: 220px;
+    width: 240px;
   }
   .main-content {
-    margin-left: 220px;
+    margin-left: 240px;
     padding: 20px;
   }
   .history-header {
@@ -29,36 +76,103 @@
   }
 }
 
-@media (max-width: 768px) {
-  body {
-    flex-direction: column;
+@media (max-width: 992px) {
+  html, body {
+    overflow-x: hidden;
   }
+  /* Sidebar colapsável - escondido por padrão */
   .sidebar {
-    position: relative;
-    width: 100%;
-    height: auto;
-    padding: 12px 0;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 280px;
+    max-width: 85vw;
+    height: 100vh;
+    z-index: 1001;
+    transform: translateX(-100%);
+    transition: transform 0.3s ease;
+    box-shadow: none;
+    overflow-y: auto;
+  }
+  body.sidebar-open .sidebar {
+    transform: translateX(0);
+    box-shadow: 4px 0 24px rgba(0, 0, 0, 0.15);
   }
   .main-content {
     margin-left: 0;
     padding: 16px;
+    width: 100%;
+    min-width: 0;
+  }
+  .mobile-menu-btn {
+    display: flex;
+  }
+  .mobile-nav-bar {
+    display: block;
   }
   .header {
+    flex-direction: row;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .header-left {
+    flex: 1;
+    min-width: 0;
+  }
+  .page-header {
     flex-direction: column;
     align-items: flex-start;
     gap: 12px;
   }
+  .page-header .tabs {
+    width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  body {
+    flex-direction: column;
+  }
+  .main-content {
+    padding: 14px;
+  }
+  .header {
+    padding: 16px 18px;
+  }
+  .header-left h2 {
+    font-size: 18px;
+  }
+  .header-left p {
+    font-size: 13px;
+  }
   .dashboard-cards {
     grid-template-columns: 1fr;
+    gap: 14px;
+  }
+  .card {
+    padding: 18px;
   }
   .history-section {
-    padding: 16px;
+    padding: 18px;
+  }
+  .history-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
   }
   .table-wrapper {
     overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    margin: 0 -18px;
+    padding: 0 18px;
   }
   table {
-    min-width: 640px;
+    min-width: 560px;
+    font-size: 13px;
+  }
+  table th, table td {
+    padding: 10px 8px;
   }
   .filters-bar {
     flex-direction: column;
@@ -102,20 +216,20 @@
     flex-wrap: wrap;
   }
   .form-container {
-    padding: 24px;
-  }
-  .right-section {
     padding: 20px;
   }
+  .right-section {
+    padding: 18px;
+  }
   .peca-item {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 1fr;
   }
   .form-footer {
     flex-direction: column;
     align-items: stretch;
   }
   .btn-group {
-    flex-direction: row;
+    flex-direction: column;
     gap: 10px;
   }
   .btn-group .btn-save,
@@ -124,7 +238,7 @@
   }
   .mao-obra-container {
     flex-direction: column;
-    align-items: flex-start;
+    align-items: stretch;
   }
   .mao-obra-container input {
     width: 100%;
@@ -133,38 +247,109 @@
   .history-list {
     margin: 0;
   }
+  .grid {
+    grid-template-columns: 1fr;
+  }
+  .cadastros-search {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .cadastros-search input[type="text"] {
+    min-width: 0;
+  }
+  .cadastros-search button[type="submit"] {
+    width: 100%;
+    justify-content: center;
+  }
+  .edit-screen-overlay {
+    padding: 16px;
+  }
+  .edit-screen {
+    max-width: 100%;
+  }
+  .orders-filters {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+  .orders-filters .search-row {
+    min-width: 0;
+    flex-direction: column;
+  }
+  .orders-filters .search-input {
+    width: 100%;
+  }
+  .orders-filters .btn-search,
+  .orders-filters .btn-clear {
+    width: 100%;
+    justify-content: center;
+  }
+  .orders-filters .status-filter-form {
+    width: 100%;
+  }
+  .orders-filters .status-dropdown {
+    min-width: 0;
+    max-width: none;
+    width: 100%;
+  }
+  .btn-create {
+    width: 100%;
+    justify-content: center;
+  }
+  .header .btn-create {
+    width: 100%;
+  }
+  body.sidebar-open {
+    overflow: hidden;
+  }
+  .client-detail-wrapper {
+    margin: 20px 0;
+    padding: 0 4px;
+  }
+  .client-detail-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .client-fields {
+    grid-template-columns: 1fr;
+  }
 }
 
 @media (max-width: 480px) {
   .profile-section {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 8px;
+    flex-direction: row;
+    align-items: center;
+  }
+  .profile-section .profile-info h4 {
+    font-size: 14px;
   }
   .menu li a {
-    padding: 10px 16px;
+    padding: 12px 20px;
   }
   .peca-item {
     grid-template-columns: 1fr;
   }
   .total-box {
     flex-direction: column;
-    align-items: flex-start;
+    align-items: stretch;
     gap: 8px;
   }
   .header-left h2 {
-    font-size: 20px;
+    font-size: 17px;
   }
   .clients-search form {
     flex-direction: column;
     align-items: stretch;
+  }
+  .clients-search input[type="text"] {
+    min-width: 0;
   }
   .clients-search button[type="submit"] {
     width: 100%;
     justify-content: center;
   }
   table {
-    min-width: 520px;
+    min-width: 480px;
   }
   .header button {
     width: 100%;
@@ -175,5 +360,8 @@
   }
   .full-width {
     grid-column: span 1;
+  }
+  .sidebar {
+    width: 260px;
   }
 }
