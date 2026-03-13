@@ -3,15 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="icon" href="IMG/favicon.svg" type="image/svg+xml">
     <title>Login - TRATTO MECÂNICA</title>
     <style>
         * { box-sizing: border-box; margin: 0; padding: 0; }
-        html, body { width: 100%; height: 100%; font-family: 'Segoe UI', Tahoma, sans-serif; overflow: hidden; }
-        body { display: flex; min-height: 100vh; }
-        .login-wrap { display: flex; width: 100%; min-width: 100%; min-height: 100vh; height: 100vh; }
-        .login-left { flex: 0 0 50%; width: 50%; min-height: 100vh; position: relative; overflow: hidden; background-image: url('IMG/logindimg.png' );height: 100vh; background-size: cover; background-position: center; background-repeat: no-repeat; }
-        .login-left::before { content: ''; position: absolute; inset: 0; background: linear-gradient(to bottom, rgba(45, 90, 61, 0.35) 0%, transparent 30%, transparent 70%, rgba(45, 90, 61, 0.35) 100%); pointer-events: none; }
+        html, body { margin: 0; padding: 0; height: 100%; }
+        body { font-family: 'Segoe UI', Tahoma, sans-serif; min-height: 100vh; display: flex; overflow: hidden; }
+        .login-wrap { display: flex; width: 100vw; min-height: 100vh; height: 100vh; align-items: stretch; }
+        .login-left { flex: 0 0 35%; width: 65%; height: 115vh; min-height: 115vh; position: relative; overflow: hidden; margin: 0; padding: 0; background-image: url('IMG/logindimg.png'); background-size: cover; background-position: center 45%; background-repeat: no-repeat; background-origin: border-box; }
         .login-right { flex: 0 0 50%; width: 50%; min-height: 100%; background: #FCFBFD; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 48px 56px; }
         .login-right .brand-block { text-align: center; margin-bottom: 32px; }
         .login-right .logo { margin: 0 auto 16px; background: #FCFBFD; padding: 20px; border-radius: 16px; display: inline-block; }
@@ -26,10 +24,10 @@
         #message { padding: 10px; border-radius: 6px; margin-bottom: 16px; text-align: center; font-size: 14px; display: none; }
         .error { background: #fdeaea; color: #e74c3c; border: 1px solid #e74c3c; }
         .success { background: #e9f7ef; color: #2ecc71; border: 1px solid #2ecc71; }
-        .btn-acessar { width: 100%; padding: 14px; border: none; border-radius: 8px; background: #2d5a3d; color: #fff; font-size: 1rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.03em; cursor: pointer; margin-bottom: 12px; }
+        .btn-acessar { width: 380px; max-width: 100%; min-width: 280px; padding: 14px; border: none; border-radius: 8px; background: #2d5a3d; color: #fff; font-size: 1rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.03em; cursor: pointer; margin-bottom: 12px; box-sizing: border-box; }
         .btn-acessar:hover { background: #234a30; }
         .btn-acessar:disabled { opacity: 0.6; cursor: not-allowed; }
-        .btn-cadastrar { display: block; width: 46%; padding: 14px; border-radius: 8px; background: #718096; color: #fff; font-size: 1rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.03em; text-align: center; text-decoration: none; }
+        .btn-cadastrar { display: block; width: 380px; max-width: 100%; min-width: 280px; padding: 14px; border-radius: 8px; background: #718096; color: #fff; font-size: 1rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.03em; text-align: center; text-decoration: none; box-sizing: border-box; }
         .btn-cadastrar:hover { background: #4a5568; color: #fff; }
         @media (max-width: 960px) {
             .login-left { display: none; }
@@ -40,7 +38,8 @@
 <body>
 
 <div class="login-wrap">
-    <div class="login-left"></div>
+    <div class="login-left" role="img" aria-label="Mecânico trabalhando na oficina TRATTO MECÂNICA">
+    </div>
     <div class="login-right">
         <div class="brand-block">
             <div class="logo"><img src="IMG/logomec.png" alt="TRATTO MECÂNICA"></div>
@@ -102,8 +101,7 @@
             },
             body: JSON.stringify({
                 uid: user.uid,
-                email: user.email,
-                nome: user.displayName || ''
+                email: user.email
             })
         });
       })

@@ -1,14 +1,26 @@
 <?php
 require_once 'db.php';
 
+function tableExists($conn, $t) {
+    $r = $conn->query("SHOW TABLES LIKE '" . $conn->real_escape_string($t) . "'");
+    return $r && $r->num_rows > 0;
+}
+
 $buscaNome = isset($_GET['q']) ? trim((string) $_GET['q']) : '';
 
-// Busca clientes (com filtro por nome se informado)
+// Busca clientes: Cliente (tradicional) + usuarios (plataforma/app)
 $clientes = [];
 $erroClientes = null;
-if (!$conn->connect_error) {
+if ($conn && !$conn->connect_error) {
+    // 1. Clientes tradicionais (tabela Cliente)
+    $tabelaCliente = 'Cliente';
+    $chk = $conn->query("SELECT TABLE_NAME FROM information_schema.TABLES WHERE TABLE_SCHEMA = DATABASE() AND LOWER(TABLE_NAME) = 'cliente' LIMIT 1");
+    if ($chk && $row = $chk->fetch_assoc()) {
+        $tabelaCliente = $row['TABLE_NAME'];
+    }
+    if (tableExists($conn, $tabelaCliente)) {
     $sql = "SELECT id_cliente, nome, cpf, telefone, email, endereco
-            FROM Cliente";
+            FROM `" . $conn->real_escape_string($tabelaCliente) . "`";
     if ($buscaNome !== '') {
         $sql .= " WHERE nome LIKE ?";
     }
@@ -30,11 +42,59 @@ if (!$conn->connect_error) {
 
     if ($res) {
         while ($row = $res->fetch_assoc()) {
+            $row['tipo'] = 'cliente';
+            $row['id_ref'] = $row['id_cliente'];
             $clientes[] = $row;
         }
     } else {
-        $erroClientes = $conn->error;
+        $erroClientes = $conn->error ?: 'Erro ao buscar clientes.';
     }
+    }
+
+    // 2. Clientes da plataforma (tabela usuarios)
+    if (tableExists($conn, 'usuarios')) {
+        $sqlU = "SELECT firebase_uid, COALESCE(NULLIF(TRIM(nome), ''), email) as nome, email FROM usuarios";
+        if ($buscaNome !== '') {
+            $sqlU .= " WHERE nome LIKE ? OR email LIKE ?";
+        }
+        $sqlU .= " ORDER BY nome ASC, email ASC";
+
+        if ($buscaNome !== '') {
+            $like = '%' . $buscaNome . '%';
+            $stmt = $conn->prepare($sqlU);
+            if ($stmt) {
+                $stmt->bind_param('ss', $like, $like);
+                $stmt->execute();
+                $resU = $stmt->get_result();
+            } else {
+                $resU = false;
+            }
+        } else {
+            $resU = $conn->query($sqlU);
+        }
+
+        if ($resU) {
+            while ($row = $resU->fetch_assoc()) {
+                $clientes[] = [
+                    'tipo' => 'usuario',
+                    'id_ref' => $row['firebase_uid'],
+                    'id_cliente' => null,
+                    'nome' => $row['nome'] ?: $row['email'],
+                    'cpf' => '—',
+                    'telefone' => '—',
+                    'email' => $row['email'],
+                    'endereco' => 'Cliente da plataforma'
+                ];
+            }
+        }
+    }
+
+    // Ordenar todos por nome
+    usort($clientes, function ($a, $b) {
+        return strcasecmp($a['nome'], $b['nome']);
+    });
+} elseif (!$conn) {
+    $erroClientes = 'Conexão com o banco de dados indisponível.';
 }
 ?>
 <!DOCTYPE html>
@@ -74,7 +134,9 @@ if (!$conn->connect_error) {
         </div>
         <ul class="menu">
             <li><a href="painel_adm.php"><i class='bx bxs-grid-alt'></i> Painel</a></li>
+            <li><a href="dashboard_financeiro.php"><i class='bx bx-line-chart'></i> Financeiro</a></li>
             <li><a href="ordens_servico.php"><i class='bx bx-list-ul'></i> Ordens de serviço</a></li>
+            <li><a href="agendamentos.php"><i class='bx bx-calendar'></i> Agendamentos</a></li>
             <li><a href="cadastros_itens.php"><i class='bx bx-wrench'></i> Peças & Serviços</a></li>
             <li><a href="clientes.php" class="active"><i class='bx bx-user'></i> Clientes</a></li>
         </ul>
@@ -130,7 +192,7 @@ if (!$conn->connect_error) {
                 </div>
             <?php else: ?>
                 <?php foreach ($clientes as $cli): ?>
-                    <div class="client-card">
+                    <div class="client-card <?php echo $cli['tipo'] === 'usuario' ? 'client-platform' : ''; ?>">
                         <div class="client-main">
                             <div class="client-name">
                                 <?php echo htmlspecialchars($cli['nome']); ?>
@@ -145,11 +207,15 @@ if (!$conn->connect_error) {
                             </div>
                         </div>
                         <div class="client-actions">
-                            <div class="badge-id">ID #<?php echo (int)$cli['id_cliente']; ?></div>
-                            <a href="editar_cliente.php?id=<?php echo (int)$cli['id_cliente']; ?>" class="btn-edit-client" title="Visualizar / editar (em breve)">
-                                <i class='bx bx-pencil'></i>
-                                <span>Editar</span>
-                            </a>
+                            <?php if ($cli['tipo'] === 'cliente'): ?>
+                                <div class="badge-id">ID #<?php echo (int)$cli['id_cliente']; ?></div>
+                                <a href="editar_cliente.php?id=<?php echo (int)$cli['id_cliente']; ?>" class="btn-edit-client" title="Visualizar / editar">
+                                    <i class='bx bx-pencil'></i>
+                                    <span>Editar</span>
+                                </a>
+                            <?php else: ?>
+                                <div class="badge-id badge-platform">Plataforma</div>
+                            <?php endif; ?>
                         </div>
                     </div>
                 <?php endforeach; ?>

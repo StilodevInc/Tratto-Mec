@@ -70,6 +70,10 @@
             letter-spacing:.08em;
             color:#6b7280;
         }
+        .badge-platform{
+            color:#22c55e;
+            font-weight:600;
+        }
         .btn-edit-client{
             display:inline-flex;
             align-items:center;

@@ -138,7 +138,10 @@ if ($id > 0 && !$conn->connect_error) {
         </div>
         <ul class="menu">
             <li><a href="painel_adm.php"><i class='bx bxs-grid-alt'></i> Painel</a></li>
+            <li><a href="dashboard_financeiro.php"><i class='bx bx-line-chart'></i> Financeiro</a></li>
             <li><a href="ordens_servico.php"><i class='bx bx-list-ul'></i> Ordens de serviço</a></li>
+            <li><a href="agendamentos.php"><i class='bx bx-calendar'></i> Agendamentos</a></li>
+            <li><a href="cadastros_itens.php"><i class='bx bx-wrench'></i> Peças & Serviços</a></li>
             <li><a href="clientes.php" class="active"><i class='bx bx-user'></i> Clientes</a></li>
         </ul>
         <div class="sidebar-footer">

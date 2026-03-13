@@ -65,10 +65,33 @@ $queries = [
         id_usuario INT AUTO_INCREMENT PRIMARY KEY,
         firebase_uid VARCHAR(128) UNIQUE NOT NULL,
         nome VARCHAR(100),
-        email VARCHAR(100) UNIQUE NOT NULL,
+        email VARCHAR(100) UNIQUE NOT NULL
     )",
     "ALTER TABLE usuarios ADD COLUMN IF NOT EXISTS nome VARCHAR(100) AFTER firebase_uid",
-    "ALTER TABLE Veiculo ADD COLUMN IF NOT EXISTS firebase_uid VARCHAR(128) AFTER id_cliente"
+    "ALTER TABLE Veiculo ADD COLUMN IF NOT EXISTS firebase_uid VARCHAR(128) AFTER id_cliente",
+    "CREATE TABLE IF NOT EXISTS despesas (
+        id INT AUTO_INCREMENT PRIMARY KEY,
+        descricao VARCHAR(255) NOT NULL,
+        valor DECIMAL(10,2) NOT NULL,
+        data_despesa DATE NOT NULL,
+        categoria VARCHAR(50) DEFAULT 'outros',
+        created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+    )",
+    "CREATE TABLE IF NOT EXISTS agendamentos (
+        id INT AUTO_INCREMENT PRIMARY KEY,
+        cliente_id INT NULL,
+        firebase_uid VARCHAR(128) NULL,
+        veiculo_id INT NULL,
+        servico_id INT NULL,
+        mecanico_id INT NULL,
+        data_agendamento DATE NOT NULL,
+        horario_agendamento TIME NOT NULL,
+        status VARCHAR(50) NOT NULL DEFAULT 'agendado',
+        observacoes TEXT,
+        id_ordem_servico INT NULL,
+        created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+        updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
+    )"
 ];
 
 foreach ($queries as $query) {

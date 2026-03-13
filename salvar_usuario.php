@@ -15,14 +15,33 @@ $nomeUsuario = isset($data['nome']) ? trim((string) $data['nome']) : null;
 if (!empty($uid) && !empty($emailLogin)) {
     require_once __DIR__ . '/PAINEL/db.php';
     if ($conn && !$conn->connect_error) {
+        // Garantir que a tabela usuarios existe
+        $chk = $conn->query("SHOW TABLES LIKE 'usuarios'");
+        if (!$chk || $chk->num_rows === 0) {
+            $create = "CREATE TABLE usuarios (
+                id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+                firebase_uid VARCHAR(128) UNIQUE NOT NULL,
+                nome VARCHAR(100),
+                email VARCHAR(100) UNIQUE NOT NULL
+            ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4";
+            if (!$conn->query($create)) {
+                error_log("salvar_usuario: falha ao criar tabela usuarios: " . $conn->error);
+            }
+        }
         $stmt = $conn->prepare("INSERT INTO usuarios (firebase_uid, email, nome) VALUES (?, ?, ?)
             ON DUPLICATE KEY UPDATE email = VALUES(email), nome = COALESCE(NULLIF(VALUES(nome), ''), nome)");
         if ($stmt) {
             $nomeVal = $nomeUsuario ?? '';
             $stmt->bind_param("sss", $uid, $emailLogin, $nomeVal);
-            $stmt->execute();
+            if (!$stmt->execute()) {
+                error_log("salvar_usuario: falha ao inserir/atualizar usuario: " . $stmt->error . " | uid=" . $uid . " | email=" . $emailLogin);
+            }
             $stmt->close();
+        } else {
+            error_log("salvar_usuario: falha ao preparar INSERT: " . $conn->error);
         }
+    } else {
+        error_log("salvar_usuario: conexao com banco indisponivel (conn=" . ($conn ? 'ok' : 'null') . ")");
     }
 }
 

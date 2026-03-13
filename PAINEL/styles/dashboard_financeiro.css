@@ -1,0 +1,177 @@
+/* Dashboard Financeiro */
+.fin-period-toggle {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 24px;
+    flex-wrap: wrap;
+}
+
+.fin-toggle-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 20px;
+    border-radius: 12px;
+    background: #020617;
+    border: 1px solid #1e293b;
+    color: #94a3b8;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: all 0.2s;
+}
+
+.fin-toggle-btn:hover {
+    background: #1e293b;
+    color: #f1f5f9;
+    border-color: #334155;
+}
+
+.fin-toggle-btn.active {
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+    border-color: #10b981;
+    color: #fff;
+}
+
+.fin-toggle-btn i {
+    font-size: 18px;
+}
+
+.fin-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+    margin-bottom: 28px;
+}
+
+.fin-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 22px;
+    border-radius: 16px;
+    background: #020617;
+    border: 1px solid #1e293b;
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.5);
+}
+
+.fin-card-icon {
+    width: 52px;
+    height: 52px;
+    min-width: 52px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 26px;
+}
+
+.fin-card-ganhos .fin-card-icon {
+    background: rgba(16, 185, 129, 0.2);
+    color: #10b981;
+}
+
+.fin-card-gastos .fin-card-icon {
+    background: rgba(239, 68, 68, 0.2);
+    color: #ef4444;
+}
+
+.fin-card-saldo .fin-card-icon {
+    background: rgba(59, 130, 246, 0.2);
+    color: #3b82f6;
+}
+
+.fin-card-content h3 {
+    margin: 0 0 8px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #94a3b8;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.fin-value {
+    margin: 0 0 6px;
+    font-size: 24px;
+    font-weight: 800;
+    color: #f1f5f9;
+}
+
+.fin-value-green {
+    color: #10b981 !important;
+}
+
+.fin-value-red {
+    color: #ef4444 !important;
+}
+
+.fin-hint {
+    font-size: 12px;
+    color: #64748b;
+}
+
+.fin-chart-section {
+    margin-bottom: 24px;
+}
+
+.fin-chart-card {
+    padding: 24px;
+    border-radius: 16px;
+    background: #020617;
+    border: 1px solid #1e293b;
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.5);
+}
+
+.fin-chart-card h3 {
+    margin: 0 0 20px;
+    font-size: 16px;
+    font-weight: 700;
+    color: #f1f5f9;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.fin-chart-card h3 i {
+    font-size: 22px;
+    color: #10b981;
+}
+
+.fin-chart-wrap {
+    position: relative;
+    height: 280px;
+}
+
+.fin-info-box {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 16px 20px;
+    border-radius: 12px;
+    background: rgba(59, 130, 246, 0.1);
+    border: 1px solid rgba(59, 130, 246, 0.3);
+    color: #93c5fd;
+    font-size: 13px;
+}
+
+.fin-info-box i {
+    font-size: 22px;
+    flex-shrink: 0;
+}
+
+.fin-info-box code {
+    background: rgba(0, 0, 0, 0.3);
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-size: 12px;
+}
+
+@media (max-width: 768px) {
+    .fin-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .fin-value {
+        font-size: 20px;
+    }
+}
